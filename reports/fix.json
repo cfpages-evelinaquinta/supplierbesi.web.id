@@ -1,0 +1,487 @@
+{
+  "site": "https://supplierbesi.web.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/besi+assental+26",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/besi+inp+8",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/besi+profil+h+beam+2",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/besi+wf+%28wide+flange%29+28",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cdn-cgi/l/email-protection/",
+      "score": 48,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "robots_txt",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/expanded/balustrademesh-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/expanded/grid-mesh-1/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/expanded/jilumesh-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/expanded/metalath-1/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/expanded/ornamesh-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grating/plain-steel/plain-grating-1/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grating/serrated-steel-grating-1/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/grating/serrated-steel/serrated-steel-grating-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/home/besi-siku/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/home/pipa-schedule/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jual+besi+beton+polos+harga+murahsha+13",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jual+besi+beton+ulir+harga+murah+14",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jual+besi+hollow+harga+murah+11",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jual+cnp+harga+murah+12-5",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jual+cnp+harga+murah+7-5",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pagar-brc/pagar-brc-5/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pipa/hitam-galvanis/pipa-hitam-galvanis-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/pipa/pipa-hitam-10/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/besi/plat-besi-9/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/bordes/plat-bordes-7/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/hitam-eser/besi-plat-hitam-eser-4/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/hitam/plat-hitam-9/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/kapal/plat-kapal-2/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/kembang/plat-kembang-3/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/seng/plat-seng-9/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/plat/strip/plat-strip-8/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tulangan/besi-ulir-2/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}

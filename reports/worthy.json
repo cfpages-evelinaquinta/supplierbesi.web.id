@@ -1,0 +1,1730 @@
+{
+  "site": "https://supplierbesi.web.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/about",
+      "score": 87
+    },
+    {
+      "url": "/assental-bandar-lampung",
+      "score": 83
+    },
+    {
+      "url": "/assental-bau-bau",
+      "score": 83
+    },
+    {
+      "url": "/assental-binjai",
+      "score": 83
+    },
+    {
+      "url": "/assental-blitar",
+      "score": 83
+    },
+    {
+      "url": "/assental-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/assental-jayapura",
+      "score": 83
+    },
+    {
+      "url": "/assental-langsa",
+      "score": 83
+    },
+    {
+      "url": "/assental-lhokseumawe",
+      "score": 83
+    },
+    {
+      "url": "/assental-lumajang",
+      "score": 83
+    },
+    {
+      "url": "/assental-magetan",
+      "score": 83
+    },
+    {
+      "url": "/assental-medan",
+      "score": 83
+    },
+    {
+      "url": "/assental-metro",
+      "score": 83
+    },
+    {
+      "url": "/assental-ngawi",
+      "score": 83
+    },
+    {
+      "url": "/assental-palangkaraya",
+      "score": 83
+    },
+    {
+      "url": "/assental-palopo",
+      "score": 83
+    },
+    {
+      "url": "/assental-pangkalpinang",
+      "score": 83
+    },
+    {
+      "url": "/assental-parepare",
+      "score": 83
+    },
+    {
+      "url": "/assental-samarinda",
+      "score": 83
+    },
+    {
+      "url": "/assental-singkawang",
+      "score": 83
+    },
+    {
+      "url": "/assental-solo",
+      "score": 83
+    },
+    {
+      "url": "/assental-sukabumi",
+      "score": 83
+    },
+    {
+      "url": "/assental-tasikmalaya",
+      "score": 83
+    },
+    {
+      "url": "/assental-tebingtinggi",
+      "score": 83
+    },
+    {
+      "url": "/assental-tuban",
+      "score": 83
+    },
+    {
+      "url": "/assental-yogyakarta",
+      "score": 83
+    },
+    {
+      "url": "/blog",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/assental/",
+      "score": 81
+    },
+    {
+      "url": "/category/assental/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-polos/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-polos/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-polos/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-polos/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-siku/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-siku/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-ulir/",
+      "score": 81
+    },
+    {
+      "url": "/category/besi-ulir/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/cnp/",
+      "score": 81
+    },
+    {
+      "url": "/category/cnp/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/expanded-metal/",
+      "score": 81
+    },
+    {
+      "url": "/category/expanded-metal/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/expanded-metal/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/expanded-metal/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/h-beam/",
+      "score": 81
+    },
+    {
+      "url": "/category/h-beam/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/h-beam/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/h-beam/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/hollow/",
+      "score": 81
+    },
+    {
+      "url": "/category/hollow/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/hollow/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/hollow/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/inp/",
+      "score": 81
+    },
+    {
+      "url": "/category/inp/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/inp/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pipa-hitam/",
+      "score": 81
+    },
+    {
+      "url": "/category/pipa-hitam/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/pipa-hitam/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/pipa-hitam/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/pipa-hitam/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 81
+    },
+    {
+      "url": "/category/unp/",
+      "score": 81
+    },
+    {
+      "url": "/category/unp/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/wf/",
+      "score": 81
+    },
+    {
+      "url": "/category/wf/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/cnp-batam",
+      "score": 83
+    },
+    {
+      "url": "/cnp-bekasi",
+      "score": 83
+    },
+    {
+      "url": "/cnp-bogor",
+      "score": 83
+    },
+    {
+      "url": "/cnp-bukit-tinggi",
+      "score": 83
+    },
+    {
+      "url": "/cnp-depok",
+      "score": 83
+    },
+    {
+      "url": "/cnp-jakarta-barat",
+      "score": 83
+    },
+    {
+      "url": "/cnp-jakarta-utara",
+      "score": 83
+    },
+    {
+      "url": "/cnp-jayapura",
+      "score": 83
+    },
+    {
+      "url": "/cnp-kediri",
+      "score": 83
+    },
+    {
+      "url": "/cnp-kepulauan-seribu",
+      "score": 83
+    },
+    {
+      "url": "/cnp-magelang",
+      "score": 83
+    },
+    {
+      "url": "/cnp-manado",
+      "score": 83
+    },
+    {
+      "url": "/cnp-palangkaraya",
+      "score": 83
+    },
+    {
+      "url": "/cnp-pasuruan",
+      "score": 83
+    },
+    {
+      "url": "/cnp-pekanbaru",
+      "score": 83
+    },
+    {
+      "url": "/cnp-serang",
+      "score": 83
+    },
+    {
+      "url": "/cnp-solo",
+      "score": 83
+    },
+    {
+      "url": "/cnp-sorong",
+      "score": 83
+    },
+    {
+      "url": "/cnp-yogyakarta",
+      "score": 83
+    },
+    {
+      "url": "/contact",
+      "score": 87
+    },
+    {
+      "url": "/expanded-balikpapan",
+      "score": 83
+    },
+    {
+      "url": "/expanded-bandung",
+      "score": 83
+    },
+    {
+      "url": "/expanded-batang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-blitar",
+      "score": 83
+    },
+    {
+      "url": "/expanded-bogor",
+      "score": 83
+    },
+    {
+      "url": "/expanded-bojonegoro",
+      "score": 83
+    },
+    {
+      "url": "/expanded-bontang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-brebes",
+      "score": 83
+    },
+    {
+      "url": "/expanded-cilacap",
+      "score": 83
+    },
+    {
+      "url": "/expanded-cimahi",
+      "score": 83
+    },
+    {
+      "url": "/expanded-cirebon",
+      "score": 83
+    },
+    {
+      "url": "/expanded-dumai",
+      "score": 83
+    },
+    {
+      "url": "/expanded-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/expanded-jakarta-timur",
+      "score": 83
+    },
+    {
+      "url": "/expanded-jambi",
+      "score": 83
+    },
+    {
+      "url": "/expanded-kediri",
+      "score": 83
+    },
+    {
+      "url": "/expanded-lubuklinggau",
+      "score": 83
+    },
+    {
+      "url": "/expanded-malang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-manado",
+      "score": 83
+    },
+    {
+      "url": "/expanded-mataram",
+      "score": 83
+    },
+    {
+      "url": "/expanded-padang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-palembang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-palu",
+      "score": 83
+    },
+    {
+      "url": "/expanded-pati",
+      "score": 83
+    },
+    {
+      "url": "/expanded-pematangsiantar",
+      "score": 83
+    },
+    {
+      "url": "/expanded-salatiga",
+      "score": 83
+    },
+    {
+      "url": "/expanded-semarang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-solo",
+      "score": 83
+    },
+    {
+      "url": "/expanded-sukabumi",
+      "score": 83
+    },
+    {
+      "url": "/expanded-surabaya",
+      "score": 83
+    },
+    {
+      "url": "/expanded-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/expanded-tebingtinggi",
+      "score": 83
+    },
+    {
+      "url": "/expanded-ternate",
+      "score": 83
+    },
+    {
+      "url": "/expanded-tuban",
+      "score": 83
+    },
+    {
+      "url": "/expanded-yogyakarta",
+      "score": 83
+    },
+    {
+      "url": "/expanded",
+      "score": 94
+    },
+    {
+      "url": "/expanded/balustrademesh/",
+      "score": 94
+    },
+    {
+      "url": "/expanded/gridmesh/",
+      "score": 94
+    },
+    {
+      "url": "/expanded/jilumesh/",
+      "score": 94
+    },
+    {
+      "url": "/expanded/metalath/",
+      "score": 94
+    },
+    {
+      "url": "/grating",
+      "score": 94
+    },
+    {
+      "url": "/grating/plain-steel/",
+      "score": 90
+    },
+    {
+      "url": "/grating/serrated-steel/",
+      "score": 90
+    },
+    {
+      "url": "/h-beam-balikpapan",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-banjarmasin",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-batam",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bau-bau",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bekasi",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bengkulu",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bima",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bogor",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-bontang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-brebes",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-denpasar",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-depok",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-gresik",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-jakarta-timur",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-jakarta-utara",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-jambi",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-jepara",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-kediri",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-lamongan",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-lumajang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-magelang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-pacitan",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-padang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-palembang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-palopo",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-pasuruan",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-pematangsiantar",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-prabumulih",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-probolinggo",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-sorong",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-surabaya",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/h-beam-tarakan",
+      "score": 83
+    },
+    {
+      "url": "/hello-world",
+      "score": 83
+    },
+    {
+      "url": "/hollow-banda-aceh",
+      "score": 83
+    },
+    {
+      "url": "/hollow-banjar",
+      "score": 83
+    },
+    {
+      "url": "/hollow-bitung",
+      "score": 83
+    },
+    {
+      "url": "/hollow-bontang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-bukit-tinggi",
+      "score": 83
+    },
+    {
+      "url": "/hollow-cilacap",
+      "score": 83
+    },
+    {
+      "url": "/hollow-gresik",
+      "score": 83
+    },
+    {
+      "url": "/hollow-jakarta-barat",
+      "score": 83
+    },
+    {
+      "url": "/hollow-jakarta-timur",
+      "score": 83
+    },
+    {
+      "url": "/hollow-jepara",
+      "score": 83
+    },
+    {
+      "url": "/hollow-kediri",
+      "score": 83
+    },
+    {
+      "url": "/hollow-kepulauan-seribu",
+      "score": 83
+    },
+    {
+      "url": "/hollow-kudus",
+      "score": 83
+    },
+    {
+      "url": "/hollow-lamongan",
+      "score": 83
+    },
+    {
+      "url": "/hollow-lhokseumawe",
+      "score": 83
+    },
+    {
+      "url": "/hollow-lubuklinggau",
+      "score": 83
+    },
+    {
+      "url": "/hollow-lumajang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-magelang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-makassar",
+      "score": 83
+    },
+    {
+      "url": "/hollow-medan",
+      "score": 83
+    },
+    {
+      "url": "/hollow-mojokerto",
+      "score": 83
+    },
+    {
+      "url": "/hollow-nganjuk",
+      "score": 83
+    },
+    {
+      "url": "/hollow-palembang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-palopo",
+      "score": 83
+    },
+    {
+      "url": "/hollow-pangkalpinang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-pekalongan",
+      "score": 83
+    },
+    {
+      "url": "/hollow-salatiga",
+      "score": 83
+    },
+    {
+      "url": "/hollow-serang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-singkawang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-solo",
+      "score": 83
+    },
+    {
+      "url": "/hollow-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/hollow-yogyakarta",
+      "score": 83
+    },
+    {
+      "url": "/hollow",
+      "score": 94
+    },
+    {
+      "url": "/",
+      "score": 87
+    },
+    {
+      "url": "/inp-balikpapan-2",
+      "score": 83
+    },
+    {
+      "url": "/inp-bandar-lampung",
+      "score": 83
+    },
+    {
+      "url": "/inp-bandung-2",
+      "score": 83
+    },
+    {
+      "url": "/inp-banjarbaru",
+      "score": 83
+    },
+    {
+      "url": "/inp-bau-bau",
+      "score": 83
+    },
+    {
+      "url": "/inp-binjai",
+      "score": 83
+    },
+    {
+      "url": "/inp-bitung",
+      "score": 83
+    },
+    {
+      "url": "/inp-blitar",
+      "score": 83
+    },
+    {
+      "url": "/inp-bojonegoro",
+      "score": 83
+    },
+    {
+      "url": "/inp-cilegon",
+      "score": 83
+    },
+    {
+      "url": "/inp-cirebon",
+      "score": 83
+    },
+    {
+      "url": "/inp-depok",
+      "score": 83
+    },
+    {
+      "url": "/inp-dumai",
+      "score": 83
+    },
+    {
+      "url": "/inp-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/inp-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/inp-jakarta-utara",
+      "score": 83
+    },
+    {
+      "url": "/inp-kediri",
+      "score": 83
+    },
+    {
+      "url": "/inp-kudus",
+      "score": 83
+    },
+    {
+      "url": "/inp-kupang",
+      "score": 83
+    },
+    {
+      "url": "/inp-langsa",
+      "score": 83
+    },
+    {
+      "url": "/inp-lubuklinggau",
+      "score": 83
+    },
+    {
+      "url": "/inp-magelang",
+      "score": 83
+    },
+    {
+      "url": "/inp-makassar",
+      "score": 83
+    },
+    {
+      "url": "/inp-medan",
+      "score": 83
+    },
+    {
+      "url": "/inp-mojokerto",
+      "score": 83
+    },
+    {
+      "url": "/inp-nganjuk",
+      "score": 83
+    },
+    {
+      "url": "/inp-ngawi",
+      "score": 83
+    },
+    {
+      "url": "/inp-padang-sidempuan",
+      "score": 83
+    },
+    {
+      "url": "/inp-palangkaraya",
+      "score": 83
+    },
+    {
+      "url": "/inp-palu",
+      "score": 83
+    },
+    {
+      "url": "/inp-pangkalpinang",
+      "score": 83
+    },
+    {
+      "url": "/inp-parepare",
+      "score": 83
+    },
+    {
+      "url": "/inp-pekalongan",
+      "score": 83
+    },
+    {
+      "url": "/inp-pekanbaru",
+      "score": 83
+    },
+    {
+      "url": "/inp-pematangsiantar",
+      "score": 83
+    },
+    {
+      "url": "/inp-sorong",
+      "score": 83
+    },
+    {
+      "url": "/inp-surabaya",
+      "score": 83
+    },
+    {
+      "url": "/inp-surakarta",
+      "score": 83
+    },
+    {
+      "url": "/inp-tangerang-selatan",
+      "score": 83
+    },
+    {
+      "url": "/inp-tanjungbalai",
+      "score": 83
+    },
+    {
+      "url": "/inp-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/inp-tarakan",
+      "score": 83
+    },
+    {
+      "url": "/inp-ternate",
+      "score": 83
+    },
+    {
+      "url": "/inp-tuban",
+      "score": 83
+    },
+    {
+      "url": "/kanal",
+      "score": 94
+    },
+    {
+      "url": "/kanal/cnp/",
+      "score": 94
+    },
+    {
+      "url": "/kanal/unp/",
+      "score": 94
+    },
+    {
+      "url": "/pagar-brc",
+      "score": 94
+    },
+    {
+      "url": "/pipa-hitam-balikpapan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-banda-aceh",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-bandar-lampung",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-batang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-bau-bau",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-bengkulu",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-binjai",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-blitar",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-bogor",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-bojonegoro",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-cilegon",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-cirebon",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-dumai",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-jakarta-barat",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-jakarta-pusat",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-kediri",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-kudus",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-kupang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-lamongan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-langsa",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-lubuklinggau",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-medan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-metro",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-mojokerto",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-nganjuk",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-ngawi",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-palangkaraya",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-palu",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-pangkalpinang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-prabumulih",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-salatiga",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-semarang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-serang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-surakarta",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tangerang-selatan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tanjungbalai",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tarakan",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tasikmalaya",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-ternate",
+      "score": 83
+    },
+    {
+      "url": "/pipa-hitam-tuban",
+      "score": 83
+    },
+    {
+      "url": "/pipa",
+      "score": 94
+    },
+    {
+      "url": "/pipa/hitam-galvanis/",
+      "score": 91
+    },
+    {
+      "url": "/pipa/hitam/",
+      "score": 94
+    },
+    {
+      "url": "/pipa/schedule/",
+      "score": 90
+    },
+    {
+      "url": "/plat",
+      "score": 90
+    },
+    {
+      "url": "/plat/besi/",
+      "score": 90
+    },
+    {
+      "url": "/plat/bordes/",
+      "score": 90
+    },
+    {
+      "url": "/plat/hitam-eser/",
+      "score": 90
+    },
+    {
+      "url": "/plat/hitam/",
+      "score": 90
+    },
+    {
+      "url": "/plat/kapal/",
+      "score": 90
+    },
+    {
+      "url": "/plat/kembang/",
+      "score": 90
+    },
+    {
+      "url": "/plat/seng/",
+      "score": 90
+    },
+    {
+      "url": "/plat/strip/",
+      "score": 90
+    },
+    {
+      "url": "/polos-ambon",
+      "score": 83
+    },
+    {
+      "url": "/polos-banda-aceh",
+      "score": 83
+    },
+    {
+      "url": "/polos-bandung",
+      "score": 83
+    },
+    {
+      "url": "/polos-banjarmasin",
+      "score": 83
+    },
+    {
+      "url": "/polos-batam",
+      "score": 83
+    },
+    {
+      "url": "/polos-batu",
+      "score": 83
+    },
+    {
+      "url": "/polos-binjai",
+      "score": 83
+    },
+    {
+      "url": "/polos-cimahi",
+      "score": 83
+    },
+    {
+      "url": "/polos-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/polos-jambi",
+      "score": 83
+    },
+    {
+      "url": "/polos-jayapura",
+      "score": 83
+    },
+    {
+      "url": "/polos-jepara",
+      "score": 83
+    },
+    {
+      "url": "/polos-kediri",
+      "score": 83
+    },
+    {
+      "url": "/polos-kudus",
+      "score": 83
+    },
+    {
+      "url": "/polos-langsa",
+      "score": 83
+    },
+    {
+      "url": "/polos-lhokseumawe",
+      "score": 83
+    },
+    {
+      "url": "/polos-madiun",
+      "score": 83
+    },
+    {
+      "url": "/polos-magetan",
+      "score": 83
+    },
+    {
+      "url": "/polos-medan",
+      "score": 83
+    },
+    {
+      "url": "/polos-metro",
+      "score": 83
+    },
+    {
+      "url": "/polos-padang-sidempuan",
+      "score": 83
+    },
+    {
+      "url": "/polos-palembang",
+      "score": 83
+    },
+    {
+      "url": "/polos-palu",
+      "score": 83
+    },
+    {
+      "url": "/polos-pasuruan",
+      "score": 83
+    },
+    {
+      "url": "/polos-pekanbaru",
+      "score": 83
+    },
+    {
+      "url": "/polos-pematangsiantar",
+      "score": 83
+    },
+    {
+      "url": "/polos-prabumulih",
+      "score": 83
+    },
+    {
+      "url": "/polos-probolinggo",
+      "score": 83
+    },
+    {
+      "url": "/polos-singkawang",
+      "score": 83
+    },
+    {
+      "url": "/polos-tangerang",
+      "score": 83
+    },
+    {
+      "url": "/polos-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/polos-tasikmalaya",
+      "score": 83
+    },
+    {
+      "url": "/polos-tebingtinggi",
+      "score": 83
+    },
+    {
+      "url": "/polos-tegal",
+      "score": 83
+    },
+    {
+      "url": "/polos-ternate",
+      "score": 83
+    },
+    {
+      "url": "/profil",
+      "score": 94
+    },
+    {
+      "url": "/profil/assental/",
+      "score": 90
+    },
+    {
+      "url": "/profil/h-beam/",
+      "score": 94
+    },
+    {
+      "url": "/profil/inp/",
+      "score": 94
+    },
+    {
+      "url": "/profil/siku/",
+      "score": 94
+    },
+    {
+      "url": "/profil/wf/",
+      "score": 90
+    },
+    {
+      "url": "/siku-balikpapan",
+      "score": 83
+    },
+    {
+      "url": "/siku-bandar-lampung",
+      "score": 83
+    },
+    {
+      "url": "/siku-banjarmasin",
+      "score": 83
+    },
+    {
+      "url": "/siku-bau-bau",
+      "score": 83
+    },
+    {
+      "url": "/siku-bekasi",
+      "score": 83
+    },
+    {
+      "url": "/siku-cirebon",
+      "score": 83
+    },
+    {
+      "url": "/siku-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/siku-jambi",
+      "score": 83
+    },
+    {
+      "url": "/siku-lubuklinggau",
+      "score": 83
+    },
+    {
+      "url": "/siku-lumajang",
+      "score": 83
+    },
+    {
+      "url": "/siku-magetan",
+      "score": 83
+    },
+    {
+      "url": "/siku-mojokerto",
+      "score": 83
+    },
+    {
+      "url": "/siku-ngawi",
+      "score": 83
+    },
+    {
+      "url": "/siku-padang",
+      "score": 83
+    },
+    {
+      "url": "/siku-palopo",
+      "score": 83
+    },
+    {
+      "url": "/siku-pangkalpinang",
+      "score": 83
+    },
+    {
+      "url": "/siku-pekalongan",
+      "score": 83
+    },
+    {
+      "url": "/siku-surakarta",
+      "score": 83
+    },
+    {
+      "url": "/siku-tarakan",
+      "score": 83
+    },
+    {
+      "url": "/siku-tasikmalaya",
+      "score": 83
+    },
+    {
+      "url": "/tulangan",
+      "score": 94
+    },
+    {
+      "url": "/tulangan/polos/",
+      "score": 94
+    },
+    {
+      "url": "/tulangan/ulir/",
+      "score": 94
+    },
+    {
+      "url": "/ulir-banjar",
+      "score": 83
+    },
+    {
+      "url": "/ulir-blora",
+      "score": 83
+    },
+    {
+      "url": "/ulir-bukit-tinggi",
+      "score": 83
+    },
+    {
+      "url": "/ulir-cilacap",
+      "score": 83
+    },
+    {
+      "url": "/ulir-cimahi",
+      "score": 83
+    },
+    {
+      "url": "/ulir-gorontalo",
+      "score": 83
+    },
+    {
+      "url": "/ulir-magetan",
+      "score": 83
+    },
+    {
+      "url": "/ulir-manado",
+      "score": 83
+    },
+    {
+      "url": "/ulir-nganjuk",
+      "score": 83
+    },
+    {
+      "url": "/ulir-pacitan",
+      "score": 83
+    },
+    {
+      "url": "/ulir-pekalongan",
+      "score": 83
+    },
+    {
+      "url": "/ulir-pematangsiantar",
+      "score": 83
+    },
+    {
+      "url": "/ulir-pontianak",
+      "score": 83
+    },
+    {
+      "url": "/ulir-salatiga",
+      "score": 83
+    },
+    {
+      "url": "/ulir-tanjungpinang",
+      "score": 83
+    },
+    {
+      "url": "/ulir-tarakan",
+      "score": 83
+    },
+    {
+      "url": "/ulir-tegal",
+      "score": 83
+    },
+    {
+      "url": "/unp-banda-aceh",
+      "score": 83
+    },
+    {
+      "url": "/unp-bandar-lampung",
+      "score": 83
+    },
+    {
+      "url": "/unp-banjarbaru",
+      "score": 83
+    },
+    {
+      "url": "/unp-batam",
+      "score": 83
+    },
+    {
+      "url": "/unp-bekasi",
+      "score": 83
+    },
+    {
+      "url": "/unp-bogor",
+      "score": 83
+    },
+    {
+      "url": "/unp-depok",
+      "score": 83
+    },
+    {
+      "url": "/unp-jakarta-selatan",
+      "score": 83
+    },
+    {
+      "url": "/unp-jepara",
+      "score": 83
+    },
+    {
+      "url": "/unp-makassar",
+      "score": 83
+    },
+    {
+      "url": "/unp-padang-sidempuan",
+      "score": 83
+    },
+    {
+      "url": "/unp-pasuruan",
+      "score": 83
+    },
+    {
+      "url": "/unp-pati",
+      "score": 83
+    },
+    {
+      "url": "/unp-salatiga",
+      "score": 83
+    },
+    {
+      "url": "/unp-semarang",
+      "score": 83
+    },
+    {
+      "url": "/unp-singkawang",
+      "score": 83
+    },
+    {
+      "url": "/unp-solo",
+      "score": 83
+    },
+    {
+      "url": "/unp-sorong",
+      "score": 83
+    },
+    {
+      "url": "/unp-tegal",
+      "score": 83
+    },
+    {
+      "url": "/unp-tuban",
+      "score": 83
+    },
+    {
+      "url": "/wf-banda-aceh",
+      "score": 83
+    },
+    {
+      "url": "/wf-bandung",
+      "score": 83
+    },
+    {
+      "url": "/wf-batu",
+      "score": 83
+    },
+    {
+      "url": "/wf-bekasi",
+      "score": 83
+    },
+    {
+      "url": "/wf-binjai",
+      "score": 83
+    },
+    {
+      "url": "/wf-bogor",
+      "score": 83
+    },
+    {
+      "url": "/wf-bontang",
+      "score": 83
+    },
+    {
+      "url": "/wf-cimahi",
+      "score": 83
+    },
+    {
+      "url": "/wf-denpasar",
+      "score": 83
+    },
+    {
+      "url": "/wf-dumai",
+      "score": 83
+    },
+    {
+      "url": "/wf-jakarta-timur",
+      "score": 83
+    },
+    {
+      "url": "/wf-kudus",
+      "score": 83
+    },
+    {
+      "url": "/wf-kupang",
+      "score": 83
+    },
+    {
+      "url": "/wf-langsa",
+      "score": 83
+    },
+    {
+      "url": "/wf-magelang",
+      "score": 83
+    },
+    {
+      "url": "/wf-malang",
+      "score": 83
+    },
+    {
+      "url": "/wf-ngawi",
+      "score": 83
+    },
+    {
+      "url": "/wf-pacitan",
+      "score": 83
+    },
+    {
+      "url": "/wf-padang-sidempuan",
+      "score": 83
+    },
+    {
+      "url": "/wf-padang",
+      "score": 83
+    },
+    {
+      "url": "/wf-pati",
+      "score": 83
+    },
+    {
+      "url": "/wf-pekanbaru",
+      "score": 83
+    },
+    {
+      "url": "/wf-singkawang",
+      "score": 83
+    },
+    {
+      "url": "/wf-tangerang",
+      "score": 83
+    },
+    {
+      "url": "/wf-tegal",
+      "score": 83
+    }
+  ]
+}
